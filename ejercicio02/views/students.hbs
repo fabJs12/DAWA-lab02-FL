@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Notas de Estudiantes</title>
+</head>
+<body>
+    <h1>Estudiantes y Notas</h1>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Nombre</th>
+            <th>Nota</th>
+        </tr>
+        {{#each students}}
+        <tr>
+            <td>{{this.name}}</td>
+            <td {{#if this.highlight}} style="background-color: yellow; font-weight: bold; color: green;" {{/if}}>
+                {{this.grade}}
+            </td>
+        </tr>
+        {{/each}}
+    </table>
+</body>
+</html>
